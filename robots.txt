@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sadara-ai.github.io/seo-sadara/sitemap.xml
