@@ -1,0 +1,18 @@
+# Sadara SEO (صدارة سيو)
+
+> Arabic-first SEO autopilot for SaaS founders who have no marketer. Add your site, connect Search Console and your CMS, switch autopilot on, and the product audits, fixes, writes, publishes and tracks visibility in Google and in AI answers, with one approval per batch.
+
+## Pages
+- [Home](https://sadara-ai.github.io/seo-sadara/index.html): what the product is, the problem, the loop, plans.
+- [Product](https://sadara-ai.github.io/seo-sadara/product.html): the six-stage loop and what gets done.
+- [AI engines](https://sadara-ai.github.io/seo-sadara/engines.html): how AI engines choose what to cite, what is measured, what is done about it.
+- [Pricing](https://sadara-ai.github.io/seo-sadara/pricing.html): 99 / 299 / 899 SAR per month, 14-day trial without a card.
+- [Demo](https://sadara-ai.github.io/seo-sadara/demo.html): interface preview with sample data.
+- [Blog](https://sadara-ai.github.io/seo-sadara/blog.html): notes on Arabic SEO and AI engines.
+- [About](https://sadara-ai.github.io/seo-sadara/about.html): who builds it and the limits.
+- [Contact](https://sadara-ai.github.io/seo-sadara/contact.html): trial requests.
+
+## Notes
+- Arabic first, English mirrored.
+- Sample data is labelled as sample data on the demo page.
+- Prices are a hypothesis, not a tested price.
