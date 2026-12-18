@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"
+      data-title-ar="جرّب · صدارة سيو" data-title-en="Demo · Sadara SEO"
+      data-desc-ar="نسخة تجريبية من لوحة أوتوبايلوت صدارة سيو: وافق على إجراء، شغّل دورة، وشوف القائمة بتتغيّر." data-desc-en="A preview of the Sadara SEO autopilot panel: approve an action, run a cycle, watch the queue change.">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>جرّب · صدارة سيو</title>
+<meta name="description" content="نسخة تجريبية من لوحة أوتوبايلوت صدارة سيو: وافق على إجراء، شغّل دورة، وشوف القائمة بتتغيّر.">
+<meta name="theme-color" content="#F7F4EE">
+<meta property="og:type" content="website">
+<meta property="og:title" content="جرّب · صدارة سيو">
+<meta property="og:description" content="نسخة تجريبية من لوحة أوتوبايلوت صدارة سيو: وافق على إجراء، شغّل دورة، وشوف القائمة بتتغيّر.">
+<meta property="og:site_name" content="Sadara SEO">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Noto+Kufi+Arabic:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+</head>
+<body class="page">
+<div class="lang-ar" lang="ar" dir="rtl">
+<header class="site-head">
+  <div class="wrap head-in">
+    <a class="brand" href="index.html" aria-label="صدارة سيو">
+      <img src="assets/mark.svg" alt="" width="26" height="26">
+      <span class="brand-name">صدارة <em>سيو</em></span>
+    </a>
+    <nav class="nav" aria-label="main"><a href="product.html">المنتج</a><a href="engines.html">المحركات</a><a href="pricing.html">الأسعار</a><a href="demo.html" aria-current="page">جرّب</a><a href="blog.html">المدونة</a><a href="about.html">عن صدارة</a></nav>
+    <div class="head-actions">
+      <button class="lang" id="langToggle" type="button" aria-label="Switch language">EN</button>
+      <a class="btn btn-ink btn-sm" href="contact.html">ابدأ التجربة</a>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<section class="page-hero">
+  <div class="wrap">
+    <p class="crumbs"><a href="index.html">الرئيسية</a> / جرّب</p>
+    <h1>شوف الدورة وهي بتشتغل.</h1>
+    <p class="lead">نسخة تجريبية من لوحة الأوتوبايلوت ببيانات وهمية. جرّب الموافقة، وشغّل دورة جديدة، وشوف القائمة بتتغيّر.</p>
+  </div>
+</section>
+
+<section class="section-tight">
+  <div class="wrap">
+    <div class="demo-shell" id="demo">
+      <div class="demo-top">
+        <div class="demo-ws"><span class="dot"></span><b class="ltr">sadara-ai.com</b><span class="badge">بيانات تجريبية</span></div>
+        <div class="demo-actions">
+          <button class="demo-btn" id="demoToggle" type="button" aria-pressed="true">الأوتوبايلوت شغّال</button>
+          <button class="demo-btn primary" id="demoRun" type="button">شغّل دورة</button>
+        </div>
+      </div>
+
+      <div class="demo-tabs" role="tablist" aria-label="demo sections">
+        <button class="demo-tab" role="tab" aria-selected="true" data-panel="p1" type="button">نظرة عامة</button>
+        <button class="demo-tab" role="tab" aria-selected="false" data-panel="p2" type="button">الإجراءات (<span id="qcount">3</span>)</button>
+        <button class="demo-tab" role="tab" aria-selected="false" data-panel="p3" type="button">المحركات</button>
+      </div>
+
+      <div class="demo-panel" id="p1">
+        <div class="demo-grid">
+          <div class="demo-card">
+            <h4>ظهورك هذا الأسبوع</h4>
+            <div class="demo-score"><b id="demoScore">68</b><span class="up">+9</span></div>
+            <div class="demo-bars" aria-hidden="true">
+              <i style="--h:28%"></i><i style="--h:36%"></i><i style="--h:33%"></i><i style="--h:48%"></i><i style="--h:56%"></i><i style="--h:52%"></i><i style="--h:66%"></i><i style="--h:74%"></i><i style="--h:80%"></i><i style="--h:86%"></i>
+            </div>
+          </div>
+          <div class="demo-card">
+            <h4>الأرقام</h4>
+            <div class="demo-kv">
+              <div><span>متوسط الترتيب في جوجل</span><b>12.4</b></div>
+              <div><span>نقرات الأسبوع</span><b>1,830</b></div>
+              <div><span>ظهور في AI Overviews</span><b>6</b></div>
+              <div><span>إشارات في المحركات الذكية</span><b>9</b></div>
+              <div><span>صفحات محتاجة إصلاح</span><b>14</b></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="demo-panel" id="p2" hidden>
+        <div class="demo-card">
+          <h4>إجراءات مستنية موافقتك</h4>
+          <ul class="demo-queue" id="demoQueue">
+            <li><span class="tag tag-content">محتوى</span><span class="qtext">صفحة مقارنة: منتجك مقابل البديل الأشهر</span><button class="demo-btn qbtn" type="button">موافقة</button></li>
+            <li><span class="tag tag-tech">تقني</span><span class="qtext">إصلاح 14 صفحة بدون وصف meta</span><button class="demo-btn qbtn" type="button">موافقة</button></li>
+            <li><span class="tag tag-tech">تقني</span><span class="qtext">ضغط 32 صورة وتحويلها إلى WebP</span><button class="demo-btn qbtn" type="button">موافقة</button></li>
+          </ul>
+          <div class="demo-empty" id="demoEmpty" hidden>خلصت القائمة. شغّل دورة جديدة عشان تشوف إجراءات تانية.</div>
+        </div>
+      </div>
+
+      <div class="demo-panel" id="p3" hidden>
+        <div class="demo-grid">
+          <div class="demo-card">
+            <h4>آخر قياس للمحركات</h4>
+            <div class="demo-kv">
+              <div><span>ChatGPT</span><b>4 من 12</b></div>
+              <div><span>Perplexity</span><b>2 من 12</b></div>
+              <div><span>Gemini</span><b>3 من 12</b></div>
+              <div><span>AI Overviews</span><b>6 ظهور</b></div>
+              <div><span>المنافس الأول</span><b>9 من 12</b></div>
+            </div>
+          </div>
+          <div class="demo-card">
+            <h4>أقوى مصدر بيستشهدوا بيه</h4>
+            <p style="font-size:13px;line-height:1.8;color:#C9C2B7;margin:0">صفحة مقارنة على موقعك، وفيها جدول فرق واضح بينك وبين البديل. المحركات بتقتبس الجداول لأنها سهلة الاستخراج.</p>
+            <p style="font-size:11.5px;color:#8E877D;margin-top:12px">التوصية: أضف سطر «مين الأنسب» أعلى الجدول.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="demo-foot"><span id="demoTime">آخر دورة: النهاردة 09:40</span><span>كل تغيير بيتسجل باسمه وتاريخه</span></div>
+    </div>
+
+    <div class="grid-3" style="margin-top:28px">
+      <article class="card"><h3>الموافقة</h3><p>كل دفعة تغييرات بتيجي بجملة واحدة وتفاصيل تحت أمرك. تقدر توافق، تعدّل، أو ترفض من غير ما تفتح أي أداة تانية.</p></article>
+      <article class="card"><h3>الدورة</h3><p>«شغّل دورة» بتعمل نفس اللي بيحصل أسبوعيًا: بتقرا الموقع، بتطلع إجراءات، وبتحطها في القائمة.</p></article>
+      <article class="card"><h3>الإيقاف</h3><p>زرار الأوتوبايلوت بيوقف التنفيذ فورًا. القياس بيفضل شغال عشان تعرف إيه اللي اتحرك.</p></article>
+    </div>
+    <p class="note" style="margin-top:16px"><b>ملاحظة:</b> الصفحة دي عرض للواجهة بس. مفيش حساب حقيقي، ومفيش موقع بيتفحص، وكل الأرقام مكتوبة هنا للتوضيح.</p>
+  </div>
+</section>
+<section class="cta-band">
+  <div class="wrap cta-in">
+    <h2>سيب السيو علينا.<br>ورجّع وقتك للمنتج.</h2>
+    <div class="cta-actions">
+      <a class="btn btn-paper" href="contact.html">ابدأ التجربة</a>
+      <span class="cta-micro">14 يوم، بدون كارت</span>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div class="foot-brand">
+      <img src="assets/mark.svg" alt="" width="22" height="22">
+      <span>صدارة <em>سيو</em></span>
+      <p>أوتوبايلوت السيو بالعربي، لمن يبني منتجه لوحده.</p>
+    </div>
+    <div class="foot-cols"><div><h4>المنتج</h4><a href="product.html">المنتج</a><a href="engines.html">المحركات</a><a href="pricing.html">الأسعار</a><a href="demo.html">جرّب المنتج</a></div><div><h4>الشركة</h4><a href="about.html">عن صدارة</a><a href="blog.html">المدونة</a><a href="contact.html">تواصل</a></div><div><h4>قانوني</h4><a href="privacy.html">الخصوصية</a><a href="terms.html">الشروط</a></div></div>
+  </div>
+  <div class="wrap foot-base">
+    <span>القاهرة · الرياض</span>
+    <span class="ltr">© 2026 Sadara SEO</span>
+  </div>
+</footer>
+</div>
+<div class="lang-en" lang="en" dir="ltr" hidden>
+<header class="site-head">
+  <div class="wrap head-in">
+    <a class="brand" href="index.html" aria-label="Sadara SEO">
+      <img src="assets/mark.svg" alt="" width="26" height="26">
+      <span class="brand-name">Sadara <em>SEO</em></span>
+    </a>
+    <nav class="nav" aria-label="main"><a href="product.html">Product</a><a href="engines.html">Engines</a><a href="pricing.html">Pricing</a><a href="demo.html" aria-current="page">Demo</a><a href="blog.html">Blog</a><a href="about.html">About</a></nav>
+    <div class="head-actions">
+      <button class="lang" id="langToggle" type="button" aria-label="Switch language">ع</button>
+      <a class="btn btn-ink btn-sm" href="contact.html">Start free</a>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<section class="page-hero">
+  <div class="wrap">
+    <p class="crumbs"><a href="index.html">Home</a> / Demo</p>
+    <h1>Watch the loop run.</h1>
+    <p class="lead">A preview of the autopilot panel with sample data. Try an approval, run a new cycle, and watch the queue change.</p>
+  </div>
+</section>
+
+<section class="section-tight">
+  <div class="wrap">
+    <div class="demo-shell" id="demo">
+      <div class="demo-top">
+        <div class="demo-ws"><span class="dot"></span><b>sadara-ai.com</b><span class="badge">Sample data</span></div>
+        <div class="demo-actions">
+          <button class="demo-btn" id="demoToggle" type="button" aria-pressed="true">Autopilot is on</button>
+          <button class="demo-btn primary" id="demoRun" type="button">Run a cycle</button>
+        </div>
+      </div>
+
+      <div class="demo-tabs" role="tablist" aria-label="demo sections">
+        <button class="demo-tab" role="tab" aria-selected="true" data-panel="p1" type="button">Overview</button>
+        <button class="demo-tab" role="tab" aria-selected="false" data-panel="p2" type="button">Actions (<span id="qcount">3</span>)</button>
+        <button class="demo-tab" role="tab" aria-selected="false" data-panel="p3" type="button">Engines</button>
+      </div>
+
+      <div class="demo-panel" id="p1">
+        <div class="demo-grid">
+          <div class="demo-card">
+            <h4>Visibility this week</h4>
+            <div class="demo-score"><b id="demoScore">68</b><span class="up">+9</span></div>
+            <div class="demo-bars" aria-hidden="true">
+              <i style="--h:28%"></i><i style="--h:36%"></i><i style="--h:33%"></i><i style="--h:48%"></i><i style="--h:56%"></i><i style="--h:52%"></i><i style="--h:66%"></i><i style="--h:74%"></i><i style="--h:80%"></i><i style="--h:86%"></i>
+            </div>
+          </div>
+          <div class="demo-card">
+            <h4>The numbers</h4>
+            <div class="demo-kv">
+              <div><span>Average Google position</span><b>12.4</b></div>
+              <div><span>Clicks this week</span><b>1,830</b></div>
+              <div><span>AI Overviews appearances</span><b>6</b></div>
+              <div><span>Mentions across AI engines</span><b>9</b></div>
+              <div><span>Pages needing a fix</span><b>14</b></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="demo-panel" id="p2" hidden>
+        <div class="demo-card">
+          <h4>Waiting for your approval</h4>
+          <ul class="demo-queue" id="demoQueue">
+            <li><span class="tag tag-content">Content</span><span class="qtext">Comparison page: you vs. the usual alternative</span><button class="demo-btn qbtn" type="button">Approve</button></li>
+            <li><span class="tag tag-tech">Technical</span><span class="qtext">Fix 14 pages missing a meta description</span><button class="demo-btn qbtn" type="button">Approve</button></li>
+            <li><span class="tag tag-tech">Technical</span><span class="qtext">Compress 32 images and convert them to WebP</span><button class="demo-btn qbtn" type="button">Approve</button></li>
+          </ul>
+          <div class="demo-empty" id="demoEmpty" hidden>The queue is clear. Run a new cycle to see more actions.</div>
+        </div>
+      </div>
+
+      <div class="demo-panel" id="p3" hidden>
+        <div class="demo-grid">
+          <div class="demo-card">
+            <h4>Last engine measurement</h4>
+            <div class="demo-kv">
+              <div><span>ChatGPT</span><b>4 of 12</b></div>
+              <div><span>Perplexity</span><b>2 of 12</b></div>
+              <div><span>Gemini</span><b>3 of 12</b></div>
+              <div><span>AI Overviews</span><b>6 appearances</b></div>
+              <div><span>Top competitor</span><b>9 of 12</b></div>
+            </div>
+          </div>
+          <div class="demo-card">
+            <h4>Strongest cited source</h4>
+            <p style="font-size:13px;line-height:1.8;color:#C9C2B7;margin:0">A comparison page on your site with a clear difference table. Engines quote tables because the facts are easy to extract.</p>
+            <p style="font-size:11.5px;color:#8E877D;margin-top:12px">Recommendation: add a "best for" line above the table.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="demo-foot"><span id="demoTime">Last run: today 09:40</span><span>Every change is logged with its author and date</span></div>
+    </div>
+
+    <div class="grid-3" style="margin-top:28px">
+      <article class="card"><h3>Approval</h3><p>Every batch arrives as one sentence with the details underneath. Approve, edit, or reject without opening another tool.</p></article>
+      <article class="card"><h3>The cycle</h3><p>"Run a cycle" does what happens weekly: reads the site, produces actions, and queues them.</p></article>
+      <article class="card"><h3>The stop</h3><p>The autopilot switch stops execution immediately. Measurement keeps running so you can see what moved.</p></article>
+    </div>
+    <p class="note" style="margin-top:16px"><b>Note:</b> this page is an interface preview. There is no real account, no site is being crawled, and every number here is written for illustration.</p>
+  </div>
+</section>
+<section class="cta-band">
+  <div class="wrap cta-in">
+    <h2>Leave SEO to us.<br>Take your time back.</h2>
+    <div class="cta-actions">
+      <a class="btn btn-paper" href="contact.html">Start the trial</a>
+      <span class="cta-micro">14 days, no card</span>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div class="foot-brand">
+      <img src="assets/mark.svg" alt="" width="22" height="22">
+      <span>Sadara <em>SEO</em></span>
+      <p>Arabic-first SEO autopilot, for people who build alone.</p>
+    </div>
+    <div class="foot-cols"><div><h4>Product</h4><a href="product.html">Product</a><a href="engines.html">Engines</a><a href="pricing.html">Pricing</a><a href="demo.html">Try the demo</a></div><div><h4>Company</h4><a href="about.html">About</a><a href="blog.html">Blog</a><a href="contact.html">Contact</a></div><div><h4>Legal</h4><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></div></div>
+  </div>
+  <div class="wrap foot-base">
+    <span>Cairo · Riyadh</span>
+    <span class="ltr">© 2026 Sadara SEO</span>
+  </div>
+</footer>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
